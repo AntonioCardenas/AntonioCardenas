@@ -25,7 +25,7 @@
 
 > Agentic Staff Engineer focused on high-fidelity interfaces, and **Google Developer Expert in Angular** for 5 consecutive years. I help teams modernize Angular applications and ship production software with AI agents. My technical writing reaches **100,000+ developers** in English and Spanish.
 
-> **New, December 2026:** my design skill [**Unmistakable**](https://github.com/AntonioCardenas/unmistakable) is now published in Claude's plugin directory, listed for Claude Code, Cowork, and the Claude apps.
+> **New, December 2026:** my design skill [**Unmistakable**](https://github.com/AntonioCardenas/unmistakable) is now published in [Claude's plugin directory](https://claude.ai/plugins/id/64819b98-c35b-4262-a8cb-1cda23a56a55%40anthropic-plugin-directory?via=directory), listed for Claude Code, Cowork, and the Claude apps.
 
 [![Google Developer Expert — Angular](https://img.shields.io/badge/Google%20Developer%20Expert-Angular-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://me.developers.google.com/u/antoniocardenas)
 [![Years Recognized](https://img.shields.io/badge/GDE-2022%20·%202023%20·%202024%20·%202025%20·%202026-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://me.developers.google.com/u/antoniocardenas)
@@ -136,7 +136,7 @@ I publish in both **English** and **Spanish**.
 
 For clients, developers, and their agents.
 
-- [Unmistakable](https://github.com/AntonioCardenas/unmistakable) — design skill that stops coding agents from shipping AI slop, then proves it with a 57-rule offline scanner. **Published in Claude's plugin directory.**
+- [Unmistakable](https://github.com/AntonioCardenas/unmistakable) — design skill that stops coding agents from shipping AI slop, then proves it with a 57-rule offline scanner. **Published in [Claude's plugin directory](https://claude.ai/plugins/id/64819b98-c35b-4262-a8cb-1cda23a56a55%40anthropic-plugin-directory?via=directory).**
 - [generate-nanobanana](https://www.yeou.dev/tools/nano-banana/) — open-source skill for Claude Code, Antigravity, and Cursor: on-brand images and video with Gemini, with a cost check before every paid call
 - [Context Cleaner](https://www.yeou.dev/tools/context-cleaner/) — free, open-source extension that resets IDE traces and AI context across VS Code, Cursor, Windsurf, Antigravity, and VSCodium. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=yeoudev.contextcleaner) and [Open VSX](https://open-vsx.org/extension/yeoudev/contextcleaner)
 - [NPM Import Validator](https://github.com/AntonioCardenas/npm-import-validator) — free, open-source extension that flags fake, misspelled, and malicious npm packages in AI-written code, before you or your agent install them. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=yeoudev.npm-import-validator) and [Open VSX](https://open-vsx.org/extension/yeoudev/npm-import-validator)
