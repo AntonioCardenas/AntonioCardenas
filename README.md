@@ -1,4 +1,16 @@
-# Antonio Cárdenas (Yeoudev) — Google Developer Expert in Angular
+<p align="center">
+  <a href="https://www.yeou.dev">
+    <img
+      src="assets/yeoudev-footer-dark.gif"
+      alt="Pixel-art animation from yeou.dev: a white fox types on a laptop in a dark lab while three small robots float around it, above the YEOU.DEV wordmark in lime blackletter"
+      width="100%"
+    />
+  </a>
+</p>
+
+# Antonio Cárdenas (Yeoudev) — Agentic Staff Engineer & GDE in Angular
+
+**Engineering and craft, shipped with agents.**
 
 <p align="center">
   <a href="https://me.developers.google.com/u/antoniocardenas">
@@ -11,7 +23,9 @@
   </a>
 </p>
 
-> Agentic Staff Engineer, **Google Developer Expert in Angular**, and technical writer. I help teams adopt AI, modernize Angular and web apps, and ship production software with agents. My technical articles have reached **100,000+ developers** in English and Spanish.
+> Agentic Staff Engineer focused on high-fidelity interfaces, and **Google Developer Expert in Angular** for 5 consecutive years. I help teams modernize Angular applications and ship production software with AI agents. My technical writing reaches **100,000+ developers** in English and Spanish.
+
+> **New, December 2026:** my design skill [**Unmistakable**](https://github.com/AntonioCardenas/unmistakable) is now published in Claude's plugin directory, listed for Claude Code, Cowork, and the Claude apps.
 
 [![Google Developer Expert — Angular](https://img.shields.io/badge/Google%20Developer%20Expert-Angular-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://me.developers.google.com/u/antoniocardenas)
 [![Years Recognized](https://img.shields.io/badge/GDE-2022%20·%202023%20·%202024%20·%202025%20·%202026-DD0031?style=for-the-badge&logo=angular&logoColor=white)](https://me.developers.google.com/u/antoniocardenas)
@@ -26,11 +40,12 @@
 |---|---|
 | **Name** | Antonio Cárdenas |
 | **Handle** | Yeoudev · [@yeoudev](https://twitter.com/yeoudev) |
-| **Role** | Agentic Staff Engineer & Technical Writer |
+| **Role** | Agentic Staff Engineer |
+| **Focus** | Angular, AI agents, high-fidelity interfaces |
 | **Location** | Honduras |
 | **Recognition** | Google Developer Expert — Angular (2022, 2023, 2024, 2025, 2026) |
-| **Specialties** | Angular migrations v8–v22 · Signals · Zoneless · AI agents · Core Web Vitals |
-| **Languages** | English & Spanish (bilingual technical content) |
+| **Specialties** | Angular modernization (v8–v22) · AI agents · Pixel shaders · Motion graphics · Micro-interactions · Micrographics |
+| **Writing** | English and Spanish |
 | **Total Reach** | 100,000+ developers |
 | **DEV Community** | 10,100+ combined followers |
 | **Website** | [www.yeou.dev](https://www.yeou.dev) |
@@ -39,9 +54,13 @@
 
 ## About
 
-Antonio Cárdenas is an Agentic Staff Engineer from Honduras focused on high-fidelity interfaces, and a **Google Developer Expert in Angular** for five consecutive years. He helps teams modernize Angular applications, from version migrations to Signals, Zoneless, and NgRx SignalStore, and builds with Next.js and Astro when a product or a content site fits them better. Either way, he ships production software with AI agents.
+I'm an Agentic Staff Engineer focused on high-fidelity interfaces, based in Honduras, and a **Google Developer Expert in Angular** for 5 consecutive years.
 
-He works at the intersection of engineering and craft: pixel shaders, motion graphics, micro-interactions, and micrographics. His technical writing reaches more than 100,000 developers, with 10,153 followers across DEV Community. He publishes every guide in both English and Spanish, contributes to open source, and makes animated GIFs and stickers with 13.8M views on GIPHY. His work has also been highlighted by the official Angular account on X.
+I help teams modernize Angular applications, from version migrations to Signals, Zoneless, and NgRx SignalStore, and I build with Next.js and Astro when a product or a content site fits them better. Either way, I ship production software with AI agents. I work at the intersection of engineering and craft: pixel shaders, motion graphics, micro-interactions, and micrographics.
+
+A tool is only useful if people can use it. So I make it easy to use: clear interfaces, motion that explains, and guides you can follow step by step. I publish every guide in both English and Spanish, with 10,153 followers across DEV Community, and contribute actively to open source. I also make animated GIFs and stickers, with 13.8M views on GIPHY. My work has been highlighted by the official Angular account on X.
+
+> Solve the problem first. Then pick the framework.
 
 [**View My Google Developer Expert Profile →**](https://me.developers.google.com/u/antoniocardenas)
 
@@ -49,7 +68,12 @@ He works at the intersection of engineering and craft: pixel shaders, motion gra
 
 ## Areas of Expertise
 
-### Angular Ecosystem
+### Interfaces & Craft
+- High-fidelity interfaces and design systems
+- Pixel shaders, motion graphics, and micro-interactions
+- Micrographics and pixel art
+
+### Angular Modernization
 - Production migrations from **Angular v8 through v22**
 - **Angular Signals**, Signal Forms, and zoneless change detection
 - Standalone components and modern control flow (`@if`, `@for`, `@switch`)
@@ -71,9 +95,9 @@ He works at the intersection of engineering and craft: pixel shaders, motion gra
 - Component architecture and design patterns
 - Testing with Vitest, including the Karma → Vitest migration
 
-### AI-Assisted Development
+### AI Agents
 - **Model Context Protocol (MCP)** and agent Skills
-- Open-source skills for Claude Code, Cursor, and Antigravity
+- Open-source skills and plugins for Claude Code, Cursor, and Antigravity
 - Shipping production software with AI agents
 
 ---
@@ -108,11 +132,17 @@ I publish in both **English** and **Spanish**.
 
 ---
 
-## Open Source
+## Things I Build
 
-- [generate-nanobanana](https://www.yeou.dev/tools/nano-banana/) — skill for Claude Code, Antigravity, and Cursor: on-brand images and video with Gemini, with a cost check before every paid call
-- [Context Cleaner](https://www.yeou.dev/tools/context-cleaner/) — extension that resets IDE traces and AI context across VS Code, Cursor, Antigravity, and JetBrains
-- [Open VSX namespace](https://open-vsx.org/namespace/yeoudev) — 2,600+ extension downloads
+For clients, developers, and their agents.
+
+- [Unmistakable](https://github.com/AntonioCardenas/unmistakable) — design skill that stops coding agents from shipping AI slop, then proves it with a 57-rule offline scanner. **Published in Claude's plugin directory.**
+- [generate-nanobanana](https://www.yeou.dev/tools/nano-banana/) — open-source skill for Claude Code, Antigravity, and Cursor: on-brand images and video with Gemini, with a cost check before every paid call
+- [Context Cleaner](https://www.yeou.dev/tools/context-cleaner/) — free, open-source extension that resets IDE traces and AI context across VS Code, Cursor, Windsurf, Antigravity, and VSCodium. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=yeoudev.contextcleaner) and [Open VSX](https://open-vsx.org/extension/yeoudev/contextcleaner)
+- [NPM Import Validator](https://github.com/AntonioCardenas/npm-import-validator) — free, open-source extension that flags fake, misspelled, and malicious npm packages in AI-written code, before you or your agent install them. Available on [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=yeoudev.npm-import-validator) and [Open VSX](https://open-vsx.org/extension/yeoudev/npm-import-validator)
+- [Frontier Humans](https://frontierhumans.com/) — website where fashion meets biotech, cybernetics, and AI, and home of the Enhanced Fashion Show in Kobe, Japan
+
+My extensions have **2,700+ downloads** on [Open VSX](https://open-vsx.org/namespace/yeoudev).
 
 ---
 
@@ -140,6 +170,7 @@ I publish in both **English** and **Spanish**.
 - **Google Developer Expert — Angular** (2022 · 2023 · 2024 · 2025 · 2026)
 - **DEV Community** contributor since 2019, with 10,100+ combined followers
 - Work highlighted by the official **Angular** account on X
+- **Unmistakable** published in Claude's plugin directory (December 2026)
 - Audience reach: **100,000+ developers** in English and Spanish
 - **13.8M views** on GIPHY
 
@@ -178,10 +209,10 @@ I publish in both **English** and **Spanish**.
 ## FAQ
 
 **Who is Antonio Cárdenas?**
-Antonio Cárdenas (online handle *Yeoudev*) is an Agentic Staff Engineer from Honduras and a **Google Developer Expert in Angular** for five consecutive years. His technical writing has reached more than 100,000 developers.
+Antonio Cárdenas (online handle *Yeoudev*) is an Agentic Staff Engineer from Honduras focused on high-fidelity interfaces, and a **Google Developer Expert in Angular** for five consecutive years. His technical writing has reached more than 100,000 developers.
 
 **What is Antonio Cárdenas known for?**
-He is known for Angular migration guides through v22, Angular Signals, bilingual English/Spanish technical writing, and open-source skills and extensions for AI agents.
+Angular migration guides through v22, bilingual technical writing in English and Spanish, and open-source tools for developers and their agents, including Unmistakable, generate-nanobanana, Context Cleaner, and NPM Import Validator.
 
 **What is a Google Developer Expert?**
 A Google Developer Expert (GDE) is recognized by Google for expertise in a Google technology, community contributions, and a track record of technical content and speaking. Antonio Cárdenas holds the **Angular** specialization.
@@ -190,13 +221,13 @@ A Google Developer Expert (GDE) is recognized by Google for expertise in a Googl
 On [yeou.dev](https://www.yeou.dev/articles/), [Dev.to](https://dev.to/antoniocardenas), and [Medium](https://yeoudev.medium.com).
 
 **Is Antonio available for consulting or speaking?**
-Yes. He takes selective engagements for talks, Angular migration consulting, and developer education. The fastest way to reach him is [LinkedIn](https://www.linkedin.com/in/antoniocardenas1/) or [me@yeou.dev](mailto:me@yeou.dev).
+Yes, for selected talks, Angular migration consulting, and developer education. The fastest way to get in touch is [LinkedIn](https://www.linkedin.com/in/antoniocardenas1/) or [me@yeou.dev](mailto:me@yeou.dev).
 
-**Does he publish in Spanish?**
+**Does Antonio publish in Spanish?**
 Yes. Every guide is published in **English** and **Spanish**.
 
 **What versions of Angular does Antonio specialize in?**
-He has migrated production Angular apps from **v8 to v22**, including Signals, zoneless, and the current `ng update` path.
+Production migrations from **v8 to v22**, including Signals, zoneless, and the current `ng update` path.
 
 ---
 
